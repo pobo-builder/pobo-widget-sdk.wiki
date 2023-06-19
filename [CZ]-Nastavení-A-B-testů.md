@@ -1,0 +1,3 @@
+# Nastavení A/B testů pro popisky produktů
+
+...
