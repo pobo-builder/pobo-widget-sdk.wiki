@@ -1,1 +1,1 @@
-..
+E-mail: info@pobo.cz
